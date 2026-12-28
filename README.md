@@ -1,5 +1,13 @@
 # ManifestSift
 
+## About this fork
+
+This is a fork maintained by [Ronee Medhi](https://productbyronee.me) for reference and evaluation. It is kept here to follow upstream work on an offline security scanner for MCP configs and Agent Skills. All credit for the original project goes to its upstream authors, and the upstream documentation in this README is preserved as published.
+
+- Upstream repository: [https://github.com/Ajayprakashk7/manifestsift](https://github.com/Ajayprakashk7/manifestsift)
+- Portfolio: [productbyronee.me](https://productbyronee.me)
+- Licence: upstream MIT licence, see [LICENSE](LICENSE)
+
 [![CI](https://github.com/Ajayprakashk7/manifestsift/actions/workflows/ci.yml/badge.svg)](https://github.com/Ajayprakashk7/manifestsift/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/manifestsift.svg)](https://www.npmjs.com/package/manifestsift)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
